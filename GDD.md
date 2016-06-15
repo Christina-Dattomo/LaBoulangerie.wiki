@@ -13,7 +13,7 @@ Table of Contents
 1.0 Game Pitch/Concept  
 
 ***
-###1.0 Game Pitch/Concept(#game-pitch) 
+###1.0 Game Pitch/Concept 
 _La Boulangerie_...  
 ...is a 3rd person RPG focused on exploration and alchemy/recipe creation. The game takes place in the fantasy world of Sunaria, in the town of Lucelle. Players take control of a character, Aina, who runs a bakery shop in Lucelle, La Boulangerie. Aina comes from a long line of alchemists with magic powers, and has been charged by the King to use her powers to support the Kingdom! To do this, players need to venture out of the town into the surrounding areas and go adventuring to find supplies, defeat monsters, and map out more of the realm. Upon returning to the shop, Aina will need to combine her retrieved items into new recipes to sell at her shop. Her creations will both support the livelihood of the town, and her own future adventures!  
 
