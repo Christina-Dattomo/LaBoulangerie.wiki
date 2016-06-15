@@ -9,9 +9,9 @@ Table of Contents
 
 [1.0 Game Pitch/Concept](#10-game-pitchconcept)  
 [1.1 Similar Titles](#11-similar-titles)  
-[1.2 Gameplay Pillars](#12-gameplay-pillars)  
-[1.3 Game Features](#13-game-features)
-[1.4 Genre / Audience](#14-genre-/-audience)
+[1.2 Gameplay Pillars](#12-gameplay-pillars)    
+[1.3 Game Features](#13-game-features)  
+[1.4 Genre / Audience](#14-genre-/-audience)  
 [2.0 Art Style](#20-art-style)
 2.1 Camera Perspective
 2.2 Particle Effects
