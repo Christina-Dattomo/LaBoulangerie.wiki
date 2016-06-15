@@ -1,2 +1,3 @@
-[GDD]([‎6/‎15/‎2016 6:09 PM] Christina D'Attomo: 
-https://github.com/Christina-Dattomo/LaBoulangerie/wiki/GDD)
+###_La Boulangerie..._ 
+...is a 3rd person RPG focused on exploration and alchemy/recipe creation being developed by Umbral Knights Studios.  
+# [GDD](https://github.com/Christina-Dattomo/LaBoulangerie/wiki/GDD)
