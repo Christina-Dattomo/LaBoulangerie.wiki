@@ -7,7 +7,7 @@ _An Umbral Knight Studios Game_
 
 Table of Contents  
 
-[1.0 Game Pitch/Concept]
+1.0 Game Pitch/Concept
 1.1 Similar Titles  
 1.2 Gameplay Pillars  
 1.0 Game Pitch/Concept  
