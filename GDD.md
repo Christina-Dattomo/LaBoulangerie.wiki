@@ -61,3 +61,35 @@ In La Boulangerie, players will be able to customize their shop however they see
 
 [Return to Top](#la-boulangerie)
 
+### 1.3 Game Features
+
+[Return to Top](#la-boulangerie)
+### 1.4 Genre / Audience
+
+[Return to Top](#la-boulangerie)
+### 2.0 Art Style
+
+[Return to Top](#la-boulangerie)
+### 2.1 Camera Perspective
+
+[Return to Top](#la-boulangerie)
+### 2.2 Particle Effects
+
+[Return to Top](#la-boulangerie)
+### 3.0 Alchemy System
+
+[Return to Top](#la-boulangerie)
+### 3.1 Leveling Up  (Alchemy)
+### 3.2 Gathering Items
+### 4.0 Combat
+### 4.1 Combat Rewards
+### 4.2 Leveling Up (Combat)
+### 4.3 Death
+### 4.4 Saving / Loading
+### 4.5 AI
+### 5.0 NPC's
+### 6.0 Quest System
+### 6.1 Completing Quests / Rewards
+### 6.2 Main Story
+### 6.3 Side Quests / Stories
+### 7.0 Audio
