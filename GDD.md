@@ -1,6 +1,8 @@
-La Boulangerie   
+**La Boulangerie  ** 
 Game Design Document  
 -An Umbral Knight Studios Game-  
+
+***
 
 Table of Contents  
 
