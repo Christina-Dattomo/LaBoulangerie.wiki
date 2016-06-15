@@ -10,6 +10,26 @@ Table of Contents
 [1.0 Game Pitch/Concept](#10-game-pitchconcept)  
 [1.1 Similar Titles](#11-similar-titles)  
 [1.2 Gameplay Pillars](#12-gameplay-pillars)  
+[1.3 Game Features]()
+1.4 Genre / Audience
+2.0 Art Style
+2.1 Camera Perspective
+2.2 Particle Effects
+3.0 Alchemy System
+3.1 Leveling Up  (Alchemy)
+3.2 Gathering Items
+4.0 Combat
+4.1 Combat Rewards
+4.2 Leveling Up (Combat)
+4.3 Death
+4.4 Saving / Loading
+4.5 AI
+5.0 NPC's
+6.0 Quest System
+6.1 Completing Quests / Rewards
+6.2 Main Story
+6.3 Side Quests / Stories
+7.0 Audio
 
 ***
 ### 1.0 Game Pitch/Concept 
@@ -40,3 +60,4 @@ Boulangerie features an “alchemy” system that is part item combination, part
 In La Boulangerie, players will be able to customize their shop however they see fit! From gathering supplies in the field and winning items by defeating monsters, they will unlock new recipes and be able to create a variety of items that will offer them shop customization options.
 
 [Return to Top](#la-boulangerie)
+
