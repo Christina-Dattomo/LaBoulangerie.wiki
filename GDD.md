@@ -80,16 +80,44 @@ In La Boulangerie, players will be able to customize their shop however they see
 
 [Return to Top](#la-boulangerie)
 ### 3.1 Leveling Up  (Alchemy)
+
+[Return to Top](#la-boulangerie)
 ### 3.2 Gathering Items
+
+[Return to Top](#la-boulangerie)
 ### 4.0 Combat
+
+[Return to Top](#la-boulangerie)
 ### 4.1 Combat Rewards
+
+[Return to Top](#la-boulangerie)
 ### 4.2 Leveling Up (Combat)
+
+[Return to Top](#la-boulangerie)
 ### 4.3 Death
+
+[Return to Top](#la-boulangerie)
 ### 4.4 Saving / Loading
+
+[Return to Top](#la-boulangerie)
 ### 4.5 AI
+
+[Return to Top](#la-boulangerie)
 ### 5.0 NPC's
+
+[Return to Top](#la-boulangerie)
 ### 6.0 Quest System
+
+[Return to Top](#la-boulangerie)
 ### 6.1 Completing Quests / Rewards
+
+[Return to Top](#la-boulangerie)
 ### 6.2 Main Story
+
+[Return to Top](#la-boulangerie)
 ### 6.3 Side Quests / Stories
+
+[Return to Top](#la-boulangerie)
 ### 7.0 Audio
+
+[Return to Top](#la-boulangerie)
