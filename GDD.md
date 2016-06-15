@@ -7,8 +7,8 @@ _An Umbral Knight Studios Game_
 
 Table of Contents  
 
-[1.0 Game Pitch/Concept](#10-game-pitchconcept)
-[1.1 Similar Titles](#11-similar-titles)
+[1.0 Game Pitch/Concept](#10-game-pitchconcept)  
+[1.1 Similar Titles](#11-similar-titles)  
 [1.2 Gameplay Pillars](#12-gameplay-pillars)  
 
 ***
