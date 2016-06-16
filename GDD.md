@@ -23,13 +23,13 @@ Table of Contents
 [4.2 Leveling Up (Combat)](#42-leveling-up-combat)   
 [4.3 Death](#43-death)    
 [4.4 Saving / Loading](#44-saving--loading)    
-4.5 AI
-5.0 NPC's
-6.0 Quest System
-6.1 Completing Quests / Rewards
-6.2 Main Story
-6.3 Side Quests / Stories
-7.0 Audio
+[4.5 AI](#45-ai)   
+[5.0 NPC's](#50-npc-s)    
+[6.0 Quest System](#60-quest-system)   
+[6.1 Completing Quests / Rewards](#61-completing-quests--rewards)   
+[6.2 Main Story](#62-main-story)   
+[6.3 Side Quests / Stories](#63-side-quests--stories)    
+[7.0 Audio](#70-audio)    
 
 ***
 ### 1.0 Game Pitch/Concept 
