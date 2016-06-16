@@ -62,6 +62,13 @@ In La Boulangerie, players will be able to customize their shop however they see
 [Return to Top](#la-boulangerie)
 
 ### 1.3 Game Features
+-Real time action combat
+-An alchemy / item synthesis system
+-Leveling up for combat and alchemy
+-Shop running & customization
+-Quests that support an overarching story
+-Changing time of day system (Day/Night Cycles)
+-Battle Companions
 
 [Return to Top](#la-boulangerie)
 ### 1.4 Genre / Audience
