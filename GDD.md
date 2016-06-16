@@ -16,8 +16,8 @@ Table of Contents
 [2.1 Camera Perspective](#21-camera-perspective)   
 [2.2 Particle Effects](#22-particle-effects)   
 [3.0 Alchemy System](#30-alchemy-system)   
-3.1 Leveling Up  (Alchemy)
-3.2 Gathering Items
+[3.1 Leveling Up (Alchemy)](#31-leveling-up-(alchemy))   
+[3.2 Gathering Items](#32-gathering-items)   
 4.0 Combat
 4.1 Combat Rewards
 4.2 Leveling Up (Combat)
@@ -79,7 +79,7 @@ In La Boulangerie, players will be able to customize their shop however they see
 ### 3.0 Alchemy System
 
 [Return to Top](#la-boulangerie)
-### 3.1 Leveling Up  (Alchemy)
+### 3.1 Leveling Up (Alchemy)
 
 [Return to Top](#la-boulangerie)
 ### 3.2 Gathering Items
