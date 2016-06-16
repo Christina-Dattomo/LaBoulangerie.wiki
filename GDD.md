@@ -22,7 +22,7 @@ Table of Contents
 [4.1 Combat Rewards](#41-combat-rewards)      
 [4.2 Leveling Up (Combat)](#42-leveling-up-combat)   
 [4.3 Death](#43-death)    
-[4.4 Saving / Loading](#44-saving-/-loading)    
+[4.4 Saving / Loading](#44-saving--loading)    
 4.5 AI
 5.0 NPC's
 6.0 Quest System
