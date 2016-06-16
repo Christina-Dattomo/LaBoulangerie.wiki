@@ -13,9 +13,9 @@ Table of Contents
 [1.3 Game Features](#13-game-features)  
 [1.4 Genre / Audience](#14-genre-/-audience)  
 [2.0 Art Style](#20-art-style)
-2.1 Camera Perspective
-2.2 Particle Effects
-3.0 Alchemy System
+[2.1 Camera Perspective](#21-camera-perspective)   
+[2.2 Particle Effects](#22-particle-effects)   
+[3.0 Alchemy System](#30-alchemy-system)   
 3.1 Leveling Up  (Alchemy)
 3.2 Gathering Items
 4.0 Combat
