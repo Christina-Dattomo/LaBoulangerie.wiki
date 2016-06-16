@@ -24,7 +24,7 @@ Table of Contents
 [4.3 Death](#43-death)    
 [4.4 Saving / Loading](#44-saving--loading)    
 [4.5 AI](#45-ai)   
-[5.0 NPC's](#50-npc-s)    
+[5.0 NPC's](#50-npcs)    
 [6.0 Quest System](#60-quest-system)   
 [6.1 Completing Quests / Rewards](#61-completing-quests--rewards)   
 [6.2 Main Story](#62-main-story)   
